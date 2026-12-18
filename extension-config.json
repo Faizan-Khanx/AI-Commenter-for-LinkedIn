@@ -1,6 +1,6 @@
 {
   "minVersion": "2.0.3",
-  "forceUpdate": false,
+  "forceUpdate": true,
   "title": "Update Required",
   "message": "A new version of CyberEthic is available. Please update the extension from the Chrome Web Store to continue.",
   "updateUrl": "https://chromewebstore.google.com/detail/jcaeaffpghakegbfccjpndjflmmlfaaj"
